@@ -62,19 +62,19 @@
       "updated_at": "2026-11-21T04:05:04.568432Z"
     },
     "V8-18": {
-      "status": "CREATED",
+      "status": "CLOSED",
       "stop_loss": "1586.3954568525307",
-      "updated_at": "2026-12-05T00:01:23.154319Z"
+      "updated_at": "2026-12-12T00:00:35.175597Z"
     },
     "V8-19": {
-      "status": "CREATED",
+      "status": "CLOSED",
       "stop_loss": "52285.9",
-      "updated_at": "2026-12-05T00:01:23.197708Z"
+      "updated_at": "2026-12-12T00:00:35.265232Z"
     },
     "V8-20": {
-      "status": "CREATED",
+      "status": "CLOSED",
       "stop_loss": "66.2055",
-      "updated_at": "2026-12-05T00:01:23.234320Z"
+      "updated_at": "2026-12-12T00:00:35.297722Z"
     }
   }
 }
