@@ -75,6 +75,16 @@
       "status": "CLOSED",
       "stop_loss": "66.2055",
       "updated_at": "2026-12-12T00:00:35.297722Z"
+    },
+    "V8-21": {
+      "status": "CREATED",
+      "stop_loss": "1347.3625",
+      "updated_at": "2026-12-16T16:00:35.096876Z"
+    },
+    "V8-22": {
+      "status": "CREATED",
+      "stop_loss": "54.981",
+      "updated_at": "2026-12-16T16:00:35.139477Z"
     }
   }
 }
